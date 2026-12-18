@@ -1,5 +1,7 @@
 # SQL analítico: receita, coorte, funil e RFM
 
+[![CI](https://github.com/Maujor71/sql-analitico/actions/workflows/ci.yml/badge.svg)](https://github.com/Maujor71/sql-analitico/actions/workflows/ci.yml)
+
 Consultas SQL versionadas sobre uma **base transacional simulada e rotulada** (3.000 clientes, 7.081 pedidos, 14.084 itens e eventos de funil em 2024, gerados por semente). A prova é a consulta correta e conferida — testes comparam o SQL contra cálculo independente em pandas.
 
 ![Receita mensal e funil](reports/figura_resumo.png)
