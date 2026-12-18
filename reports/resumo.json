@@ -1,0 +1,75 @@
+{
+  "simulado": true,
+  "tabelas": {
+    "clientes": 3000,
+    "pedidos": 7081,
+    "produtos": 20,
+    "itens": 14084,
+    "eventos": 7126
+  },
+  "consultas": {
+    "01_receita_mensal": {
+      "linhas": 12,
+      "colunas": [
+        "mes",
+        "pedidos",
+        "receita",
+        "variacao_vs_mes_anterior",
+        "media_movel_3m"
+      ]
+    },
+    "02_ranking_produtos": {
+      "linhas": 20,
+      "colunas": [
+        "categoria",
+        "produto_id",
+        "unidades",
+        "receita",
+        "posicao_na_categoria"
+      ]
+    },
+    "03_coorte_retencao": {
+      "linhas": 78,
+      "colunas": [
+        "mes_coorte",
+        "meses_desde_cadastro",
+        "clientes_ativos",
+        "clientes",
+        "retencao_pct"
+      ]
+    },
+    "04_funil": {
+      "linhas": 4,
+      "colunas": [
+        "etapa",
+        "clientes",
+        "conversao_da_etapa_pct",
+        "conversao_total_pct"
+      ]
+    },
+    "05_rfm": {
+      "linhas": 2640,
+      "colunas": [
+        "cliente_id",
+        "recencia_dias",
+        "frequencia",
+        "valor",
+        "r",
+        "f",
+        "m"
+      ]
+    },
+    "06_canal_uf": {
+      "linhas": 15,
+      "colunas": [
+        "canal",
+        "uf",
+        "clientes",
+        "pedidos",
+        "receita",
+        "ticket_medio"
+      ]
+    }
+  },
+  "receita_total": 4562366.45
+}
